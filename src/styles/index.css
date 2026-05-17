@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;600;700&family=Inter:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-cream text-ink font-sans antialiased;
+  }
+
+  h1, h2, h3 {
+    @apply font-serif;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-cream;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-rose rounded-full;
+  }
+}
+
+@layer components {
+  .section-padding {
+    @apply px-6 py-24 md:px-16 lg:px-28;
+  }
+
+  .glass {
+    @apply bg-white/60 backdrop-blur-md border border-white/80;
+  }
+
+  .tag-pill {
+    @apply inline-block text-xs tracking-widest uppercase text-rose font-sans font-medium
+           px-4 py-1.5 rounded-full bg-blush/50 border border-blush mb-6;
+  }
+}
